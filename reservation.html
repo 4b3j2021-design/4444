@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="聯絡 ÉTERNEL 品牌團隊，預約鑑賞或提出商品詢問。" />
+  <title>預約鑑賞 | ÉTERNEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+  <header class="site-header inner-page-header">
+    <a class="brand" href="index.html" aria-label="ÉTERNEL 首頁">ÉTERNEL</a>
+    <nav class="main-nav" aria-label="主要導覽">
+      <a href="news.html">最新消息</a>
+      <a href="collection.html">系列錶款</a>
+      <a href="craft.html">製錶工藝</a>
+      <a href="story.html">品牌故事</a>
+      <a href="brand.html">品牌色票</a>
+      <a class="nav-reserve" href="reservation.html" aria-current="page">預約鑑賞</a>
+    </nav>
+    <button class="menu-button" type="button" aria-label="開啟選單" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main class="interior-page reservation-page">
+    <section class="reservation-intro">
+      <p class="eyebrow">BOOK AN APPOINTMENT</p>
+      <h1>預約鑑賞，<br>與時間相遇。</h1>
+      <p>留下聯絡資料與想詢問的內容，讓我們了解你的需求。</p>
+    </section>
+    <section class="reservation-form-section" aria-labelledby="reservationTitle">
+      <h2 id="reservationTitle">品牌詢問</h2>
+      <div class="reservation-form">
+        <label for="reservationName">姓名</label>
+        <input id="reservationName" name="name" autocomplete="name" placeholder="請輸入姓名" />
+        <label for="reservationContact">聯絡方式</label>
+        <input id="reservationContact" name="contact" autocomplete="email" placeholder="電話或電子郵件" />
+        <label for="reservationMessage">訊息</label>
+        <textarea id="reservationMessage" name="message" rows="5" placeholder="請輸入想詢問的商品或內容"></textarea>
+        <p class="reservation-note">表單目前僅供填寫展示，尚未連接寄送服務。</p>
+        <button type="button" disabled>送出詢問（尚未開放）</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="index.html">ÉTERNEL</a>
+    <p>TIME, ELEVATED.</p>
+    <div><a href="collection.html">線上系列</a><a href="craft.html">工藝</a><a href="story.html">品牌</a><a href="brand.html">品牌色票</a></div>
+  </footer>
+  <script src="nav.js"></script>
+</body>
+</html>

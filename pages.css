@@ -1,0 +1,322 @@
+.inner-page-header {
+  background: rgba(17, 17, 15, 0.92);
+  backdrop-filter: blur(12px);
+}
+
+.interior-page {
+  min-height: calc(100vh - 160px);
+  padding-top: 88px;
+}
+
+.interior-page .section-heading h1,
+.craft-copy h1 {
+  margin: 0;
+  font-family: "Noto Serif TC", serif;
+  font-size: clamp(42px, 5vw, 72px);
+  font-weight: 400;
+}
+
+.story-page {
+  min-height: calc(100vh - 88px);
+  padding-top: 110px;
+}
+
+.story-page .story-grid h2 {
+  margin: 0 0 14px;
+  font-family: "Noto Serif TC", serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.reservation-page {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(380px, 1.1fr);
+  min-height: calc(100vh - 160px);
+  background: var(--paper);
+}
+
+.reservation-intro {
+  padding: 120px 7vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.reservation-intro .eyebrow {
+  color: var(--gold);
+}
+
+.reservation-intro h1 {
+  margin: 0 0 24px;
+  font-family: "Noto Serif TC", serif;
+  font-size: clamp(48px, 5vw, 72px);
+  line-height: 1.16;
+  font-weight: 400;
+}
+
+.reservation-intro > p:last-child {
+  max-width: 420px;
+  color: rgba(255,255,255,.68);
+  line-height: 1.9;
+}
+
+.reservation-form-section {
+  padding: 100px clamp(32px, 7vw, 100px);
+  align-self: center;
+}
+
+.reservation-form-section h2 {
+  margin: 0 0 28px;
+  font-family: "Noto Serif TC", serif;
+  font-size: 34px;
+  font-weight: 400;
+}
+
+.reservation-form {
+  display: grid;
+  gap: 12px;
+}
+
+.reservation-form label {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.reservation-form input,
+.reservation-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+}
+
+.reservation-form textarea {
+  resize: vertical;
+}
+
+.reservation-form button {
+  min-height: 54px;
+  margin-top: 8px;
+  border: 0;
+  background: #aaa79f;
+  color: white;
+  font: inherit;
+}
+
+.reservation-form button:disabled {
+  cursor: not-allowed;
+}
+
+.reservation-note {
+  margin: 4px 0 0;
+  color: #77736b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.news-intro {
+  padding: 92px 8vw 56px;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.news-intro .eyebrow {
+  color: var(--gold);
+}
+
+.news-intro h1 {
+  margin: 0 0 18px;
+  font-family: "Noto Serif TC", serif;
+  font-size: clamp(52px, 7vw, 82px);
+  font-weight: 400;
+}
+
+.news-intro > p:not(.eyebrow) {
+  max-width: 560px;
+  color: rgba(255,255,255,.68);
+  line-height: 1.9;
+}
+
+.news-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 40px;
+  font-size: 13px;
+}
+
+.news-categories a {
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255,255,255,.4);
+}
+
+.news-section {
+  padding: 76px 8vw;
+}
+
+.news-section-tinted {
+  background: #e8e5df;
+}
+
+.news-section-heading {
+  margin-bottom: 30px;
+}
+
+.news-section-heading .eyebrow {
+  margin-bottom: 10px;
+  color: #77736b;
+}
+
+.news-section-heading h2 {
+  margin: 0;
+  font-family: "Noto Serif TC", serif;
+  font-size: 42px;
+  font-weight: 400;
+}
+
+.news-feature {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 36px;
+  align-items: stretch;
+  padding: 28px;
+  background: var(--white);
+}
+
+.news-feature-mark {
+  min-height: 220px;
+  display: grid;
+  place-items: center;
+  background: #c7b58c;
+  color: var(--ink);
+  font-family: "Noto Serif TC", serif;
+  font-size: 70px;
+}
+
+.news-feature > div:last-child {
+  align-self: center;
+}
+
+.news-date {
+  margin: 0 0 12px;
+  color: #77736b;
+  font-size: 11px;
+  letter-spacing: .5px;
+}
+
+.news-feature h3,
+.news-card h3 {
+  margin: 0 0 14px;
+  font-family: "Noto Serif TC", serif;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.news-feature > div:last-child > p:not(.news-date),
+.news-card > p:not(.news-date) {
+  max-width: 680px;
+  margin: 0;
+  color: #68665f;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.news-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.news-card {
+  min-height: 250px;
+  padding: 30px;
+  background: var(--white);
+}
+
+.news-link {
+  display: inline-flex;
+  gap: 18px;
+  margin-top: 24px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid currentColor;
+  font-size: 12px;
+}
+
+.news-series-feature .news-feature-mark {
+  background: var(--ink);
+  color: var(--gold);
+  font-size: 46px;
+}
+
+@media (max-width: 900px) {
+  .interior-page {
+    padding-top: 72px;
+  }
+
+  .story-page {
+    padding-top: 90px;
+  }
+
+  .reservation-page {
+    grid-template-columns: 1fr;
+  }
+
+  .reservation-intro {
+    min-height: 420px;
+    padding: 90px 8vw 60px;
+  }
+
+  .reservation-form-section {
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+    padding: 70px 8vw 90px;
+  }
+
+  .news-feature {
+    grid-template-columns: 160px 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 560px) {
+  .news-intro {
+    padding: 74px 6vw 44px;
+  }
+
+  .news-categories {
+    gap: 18px;
+  }
+
+  .news-section {
+    padding: 58px 6vw;
+  }
+
+  .news-section-heading h2 {
+    font-size: 36px;
+  }
+
+  .news-feature,
+  .news-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .news-feature {
+    padding: 18px;
+    gap: 20px;
+  }
+
+  .news-feature-mark {
+    min-height: 150px;
+  }
+
+  .news-card {
+    min-height: auto;
+    padding: 24px;
+  }
+}
